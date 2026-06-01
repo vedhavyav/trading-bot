@@ -1,0 +1,23 @@
+2026-06-01 19:21:07,962 - trading_bot - INFO - Placing MARKET order for 0.01 BTCUSDT at BUY side. Price: None
+2026-06-01 19:21:07,963 - trading_bot - DEBUG - Sending POST request to /fapi/v1/order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780321867963, 'signature': 'fe0ec7c12d251cda1104e189bc4e8db5735eb27f2ab46c1f7e6eb0046084604d'}
+2026-06-01 19:21:09,183 - trading_bot - ERROR - HTTPError: 400 Client Error: Bad Request for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.01&timestamp=1780321867963&signature=fe0ec7c12d251cda1104e189bc4e8db5735eb27f2ab46c1f7e6eb0046084604d | Response: {"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-06-01 19:21:09,184 - trading_bot - ERROR - Order Placement Error: Binance API Error: {"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-06-01 19:21:10,900 - trading_bot - INFO - Placing LIMIT order for 0.01 BTCUSDT at SELL side. Price: 65000.0
+2026-06-01 19:21:10,900 - trading_bot - DEBUG - Sending POST request to /fapi/v1/order with params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 65000.0, 'timeInForce': 'GTC', 'timestamp': 1780321870900, 'signature': 'e1d98a47d82856a8d5e0a418fdf5d9a5739cddd3338afb9d49cf9793a7e33dae'}
+2026-06-01 19:21:11,668 - trading_bot - ERROR - HTTPError: 400 Client Error: Bad Request for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.01&price=65000.0&timeInForce=GTC&timestamp=1780321870900&signature=e1d98a47d82856a8d5e0a418fdf5d9a5739cddd3338afb9d49cf9793a7e33dae | Response: {"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-06-01 19:21:11,669 - trading_bot - ERROR - Order Placement Error: Binance API Error: {"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-06-01 19:21:45,039 - trading_bot - DEBUG - Time offset synced: -4305ms
+2026-06-01 19:21:45,040 - trading_bot - INFO - Placing MARKET order for 0.01 BTCUSDT at BUY side. Price: None
+2026-06-01 19:21:45,040 - trading_bot - DEBUG - Sending POST request to /fapi/v1/order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780321900735, 'signature': '90de5f0fc5a80517ded34e70966533c50e4d270e9e5c79b4248f12d3bbef4a16'}
+2026-06-01 19:21:45,669 - trading_bot - DEBUG - Received response: 200
+2026-06-01 19:21:45,670 - trading_bot - INFO - Order successfully placed. Order ID: 13701071010
+2026-06-01 19:21:47,100 - trading_bot - DEBUG - Time offset synced: -4298ms
+2026-06-01 19:21:47,103 - trading_bot - INFO - Placing LIMIT order for 0.01 BTCUSDT at SELL side. Price: 65000.0
+2026-06-01 19:21:47,103 - trading_bot - DEBUG - Sending POST request to /fapi/v1/order with params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 65000.0, 'timeInForce': 'GTC', 'timestamp': 1780321902805, 'signature': '0e1a315f700c4e2aae685661b73d10f1ea73dc17544e32dd3a04624b1ed6e6a4'}
+2026-06-01 19:21:47,751 - trading_bot - ERROR - HTTPError: 400 Client Error: Bad Request for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.01&price=65000.0&timeInForce=GTC&timestamp=1780321902805&signature=0e1a315f700c4e2aae685661b73d10f1ea73dc17544e32dd3a04624b1ed6e6a4 | Response: {"code":-4024,"msg":"Limit price can't be lower than 68106.61."}
+2026-06-01 19:21:47,752 - trading_bot - ERROR - Order Placement Error: Binance API Error: {"code":-4024,"msg":"Limit price can't be lower than 68106.61."}
+2026-06-01 19:22:07,663 - trading_bot - DEBUG - Time offset synced: -4301ms
+2026-06-01 19:22:07,667 - trading_bot - INFO - Placing LIMIT order for 0.01 BTCUSDT at SELL side. Price: 100000.0
+2026-06-01 19:22:07,667 - trading_bot - DEBUG - Sending POST request to /fapi/v1/order with params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 100000.0, 'timeInForce': 'GTC', 'timestamp': 1780321923366, 'signature': '05cbd882ba140617af07f982e2d1faa1956721cc1cdbffdb42a65dbd04c15ca6'}
+2026-06-01 19:22:08,195 - trading_bot - DEBUG - Received response: 200
+2026-06-01 19:22:08,198 - trading_bot - INFO - Order successfully placed. Order ID: 13701097738
